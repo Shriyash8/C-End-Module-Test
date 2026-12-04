@@ -1,18 +1,21 @@
 // 1 + 11 + 111 + 1111..
 #include<stdio.h>
-int printNumber(int, int);
 void main(){
 
+    int number;
+    int terms = 0;
+    int sum = 0;
 
-    int series = printNumber(1, 10);
-    printf("%d", series);
+    printf("Enter number of terms: ");
+    scanf("%d", &number);
 
-}
-int printNumber(int first, int second){
+    for(int i = 1; i <= number; i++){
+        terms = (terms* 10) + 1;
+        sum += terms;
 
-    for(int i = 1; i <= inerations; )
-
-    int current = number + 10;
-    return current;
-
+        printf("%d", terms);        
+        if (i < number){
+            printf(" + ");
+        }
+    }
 }
